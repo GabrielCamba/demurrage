@@ -1,0 +1,21 @@
+#!/bin/sh
+# Validate the documentation set before every commit that touches Markdown.
+#
+# Installed through `git config core.hooksPath .githooks`; see the README.
+# Bypass with `git commit --no-verify` only when you know why it fails.
+
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+
+# Nothing to validate when the commit stages no Markdown.
+if ! git diff --cached --name-only --diff-filter=ACMR | grep -q '\.md$'; then
+  exit 0
+fi
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "pre-commit: node is required to run infra/scripts/docs-check.mjs" >&2
+  exit 1
+fi
+
+exec node "$root/infra/scripts/docs-check.mjs"

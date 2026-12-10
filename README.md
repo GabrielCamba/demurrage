@@ -62,6 +62,22 @@ This project is specification-first. A feature is not started until its normativ
 
 Changing a locked decision requires a spec, an ADR, and explicit user approval.
 
+### Local checks
+
+The documentation set is validated by a zero-dependency script:
+
+```bash
+node infra/scripts/docs-check.mjs
+```
+
+Enable the same check as a `pre-commit` hook (per clone, once):
+
+```bash
+git config core.hooksPath .githooks
+```
+
+The hook runs only when a commit stages Markdown, and `git commit --no-verify` bypasses it.
+
 ## License
 
 This repository uses a split license by layer:
