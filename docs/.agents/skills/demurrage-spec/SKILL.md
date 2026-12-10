@@ -1,9 +1,9 @@
 ---
-name: rust-spec
-description: Create or revise a normative Rust protocol spec under docs/specs. Use when defining protocol behavior, writing requirement IDs, drafting acceptance criteria, or turning an approved decision into testable requirements. Do not use for architecture prose, ADRs, or implementation.
+name: demurrage-spec
+description: Create or revise a normative Demurrage protocol spec under docs/specs. Use when defining protocol behavior, writing requirement IDs, drafting acceptance criteria, or turning an approved decision into testable requirements. Do not use for architecture prose, ADRs, or implementation.
 ---
 
-# Rust Protocol Spec Author
+# Demurrage Protocol Spec Author
 
 Create one normative spec at a time. The spec defines behavior. The constitution, accepted specs, and approved ADRs remain the binding sources.
 

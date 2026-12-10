@@ -7,7 +7,7 @@
 
 ## Context
 
-C-17 owns event ingestion for the Rust protocol. The chain is the source of truth; the indexer is a reconstructable cache. Postgres is the only durable store; the indexer owns writes to it, and the API is read-only. C-01–C-12 define the protocol events, their fields, their effects, their errors, and their order. C-13 provides the generated ABIs and event types. C-18 owns the read model, its entities, fields, provenance, freshness storage, and schema. C-19 owns the public API. C-32, C-33, C-34, and C-35 own the local stack, deployment artifacts, CI gates, and cross-stack scenarios.
+C-17 owns event ingestion for the Demurrage protocol. The chain is the source of truth; the indexer is a reconstructable cache. Postgres is the only durable store; the indexer owns writes to it, and the API is read-only. C-01–C-12 define the protocol events, their fields, their effects, their errors, and their order. C-13 provides the generated ABIs and event types. C-18 owns the read model, its entities, fields, provenance, freshness storage, and schema. C-19 owns the public API. C-32, C-33, C-34, and C-35 own the local stack, deployment artifacts, CI gates, and cross-stack scenarios.
 
 This spec defines how the indexer reads a configured EVM chain, discovers the protocol contracts, decodes every protocol event, orders and keys it, commits it exactly once, handles reorgs and finality, replays deterministically, and exposes operational lag and failure signals. It does not define protocol behavior, read-model entities, API routes, or implementation choices.
 

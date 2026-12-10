@@ -1,10 +1,10 @@
-# Rust — Agent Instructions
+# Demurrage — Agent Instructions
 
 ## What this repository is
 
-Rust is an EVM protocol for community currencies with demurrage ("rust"). Each community gets its own token, treasury, membership registry, governance, and funding budget, created together by a factory through a three-person QR ceremony. Clients are an Android wallet and a public dashboard. Off-chain services are an indexer/API and a gas relayer.
+Demurrage is an EVM protocol for community currencies whose value decays over time — a charge the protocol calls "rust". Each community gets its own token, treasury, membership registry, governance, and funding budget, created together by a factory through a three-person QR ceremony. Clients are an Android wallet and a public dashboard. Off-chain services are an indexer/API and a gas relayer.
 
-"Rust" is the coin concept, not the implementation language.
+"demurrage" is the protocol name; "rust" is the coin concept, not the Rust programming language.
 
 ## Current status
 

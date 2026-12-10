@@ -9,7 +9,7 @@
 
 ## Context
 
-Rust bootstraps a new community's funding pool with native gas from a protocol-level genesis gas treasury. Q-018–Q-025 established one permissionless pool, a factory allocation of `min(owner-set amount, balance)`, a single owner who sets the amount, an immutable range, two-step transfer, and renunciation. Q-034 fixed the concrete minimum, initial, and maximum as deployment inputs. C-11 is accepted and owns the ceremony, atomic creation, and the factory's creation-time request; C-07 treats the allocation as an ordinary native deposit. C-12 depends on this ADR.
+Demurrage bootstraps a new community's funding pool with native gas from a protocol-level genesis gas treasury. Q-018–Q-025 established one permissionless pool, a factory allocation of `min(owner-set amount, balance)`, a single owner who sets the amount, an immutable range, two-step transfer, and renunciation. Q-034 fixed the concrete minimum, initial, and maximum as deployment inputs. C-11 is accepted and owns the ceremony, atomic creation, and the factory's creation-time request; C-07 treats the allocation as an ordinary native deposit. C-12 depends on this ADR.
 
 Without a bounded parameter role, the per-community amount would be a protocol constant or a factory constant; changing it would require redeploying the factory. A privileged role introduces centralization and key-management risk. The constitution requires immutable deployment and no admin over communities; the factory has no post-creation admin. The role must therefore be narrow, observable, and unable to touch pool funds or deployed communities.
 
@@ -45,7 +45,7 @@ The normative details, errors, events, reads, and tests are in C-12, not restate
 
 ## Consequences
 
-- Rust has one protocol-level privileged parameter role. This is a deliberate, bounded exception to the otherwise admin-free community modules.
+- Demurrage has one protocol-level privileged parameter role. This is a deliberate, bounded exception to the otherwise admin-free community modules.
 - The owner key is security-critical for the amount but cannot move funds. Compromise can change the per-community amount within the range, not withdraw or redirect.
 - The immutable range must be chosen carefully at deployment. If it is too narrow, the amount cannot track gas costs; if it is too wide, the owner has more discretion.
 - Renunciation is irreversible. After renunciation, the amount cannot change; a new amount requires a new deployment.

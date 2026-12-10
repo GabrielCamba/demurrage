@@ -7,7 +7,7 @@
 
 ## Context
 
-`packages/sdk-qr/` owns the wire format for every QR payload exchanged by the Rust clients. A QR payload is versioned, bounded, public-data-only, canonically encoded, and checksummed. This spec defines that wire format, the two v1 payload types, the pure encode/decode codec, and the strict parsing rules. It does not define what a payload means: C-10 owns the signed payload, C-11 owns the community config, and C-15 owns the proposal action payload.
+`packages/sdk-qr/` owns the wire format for every QR payload exchanged by the Demurrage clients. A QR payload is versioned, bounded, public-data-only, canonically encoded, and checksummed. This spec defines that wire format, the two v1 payload types, the pure encode/decode codec, and the strict parsing rules. It does not define what a payload means: C-10 owns the signed payload, C-11 owns the community config, and C-15 owns the proposal action payload.
 
 The QR channel is one side of the wallet connection decision. The dashboard may connect to a wallet through WalletConnect or a QR handoff; that choice remains open in [`architecture/decisions.md`](../../architecture/decisions.md). C-16 defines the QR side when that channel is used, and neither selects nor requires the channel.
 

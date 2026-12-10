@@ -12,7 +12,7 @@ This log records the clarification interview that feeds the specs. A decision he
 | W-001 | Repository artifacts are written in English; chat replies are in Spanish. |
 | W-002 | No code, manifests, scaffolds, or implementation in this phase. |
 | W-003 | Specs define what and why only; no stack, architecture, file names, function names, libraries, or code. |
-| W-004 | Specs use the `rust-spec` skill and the conventions in [`specs/README.md`](./specs/README.md). |
+| W-004 | Specs use the `demurrage-spec` skill and the conventions in [`specs/README.md`](./specs/README.md). |
 | W-005 | Specs must be sufficient to build a work plan with acceptance criteria and a test plan; implementation and test execution come later. |
 | W-006 | Questions are asked one at a time; unresolved items are marked `[NECESITA ACLARACIÓN]`. |
 | W-007 | A capability map is approved before the first spec is written. |

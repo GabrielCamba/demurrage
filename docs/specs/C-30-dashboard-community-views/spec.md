@@ -382,7 +382,7 @@ Expected: the first URL renders the community page. The second and third render 
 
 ### Example 10: metadata without figures
 
-Input: community `C1` has `name` `Rust Demo`, `symbol` `RUST`, `totalSupply` `"1250000000000000000000"`, and a proposal with `status` `"voting"`.
+Input: community `C1` has `name` `Demurrage Demo`, `symbol` `DMG`, `totalSupply` `"1250000000000000000000"`, and a proposal with `status` `"voting"`.
 
 Expected: the community page title and description contain the community label and the canonical address and contain no supply figure and no proposal status; the OpenGraph image is the same for two responses whose supply differs; the canonical link is `/communities/0x00000000000000000000000000000000000000c1` with no query string.
 

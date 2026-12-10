@@ -8,7 +8,7 @@ On the other hand, we have bad news for common people. Bad news is ***we are rep
 
 ***Accumulation is power. Let’s think about borrowing money from a whale. They’ll be richer because they have more money to lend. And that’s an infinite problem that the current system can’t solve.***
 
-# Rust
+# Demurrage
 
 The answer is rust\! Let’s imagine what we can do if there’s a rusty coin.
 

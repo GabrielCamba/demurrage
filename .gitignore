@@ -1,5 +1,5 @@
 # =============================================================================
-# Rust — repository ignore rules
+# Demurrage — repository ignore rules
 #
 # Only project artifacts are tracked. Anything that belongs to an AI assistant,
 # an editor, the operating system, or a build stays out of the repository.
@@ -28,12 +28,12 @@ GEMINI.md
 AGENTS.local.md
 skills-lock.json
 .github/copilot-instructions.md
-# Exception: the rust-spec authoring helper is part of the documentation
+# Exception: the demurrage-spec authoring helper is part of the documentation
 # workflow (docs/specs/README.md links to it), so it is tracked.
 docs/.agents/*
 !docs/.agents/skills/
 docs/.agents/skills/*
-!docs/.agents/skills/rust-spec/
+!docs/.agents/skills/demurrage-spec/
 .github/copilot-instructions.md
 
 # --- Secrets and environment -------------------------------------------------

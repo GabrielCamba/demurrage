@@ -3,7 +3,7 @@
 - **Status:** approved working record, not normative
 - **Last updated:** 2026-12-10
 
-This map is the approved plan for the Rust v1 spec set. It defines one capability per spec, the owner area, the affected areas, dependencies, scope boundaries, and the order in which the specs will be written. It does not define protocol behavior; accepted specs do.
+This map is the approved plan for the Demurrage v1 spec set. It defines one capability per spec, the owner area, the affected areas, dependencies, scope boundaries, and the order in which the specs will be written. It does not define protocol behavior; accepted specs do.
 
 The area codes come from the registry in [`README.md`](./README.md). Planned specs are shown in code formatting as `<C-XX-topic>/spec.md` and are not links until the files exist.
 

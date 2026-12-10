@@ -2,11 +2,11 @@
 
 [Architecture index](./README.md) · [Next: Containers](./containers.md)
 
-This page defines the system boundary: who uses Rust, which external systems it depends on, what v1 excludes, and which architectural drivers shape the rest of the design.
+This page defines the system boundary: who uses Demurrage, which external systems it depends on, what v1 excludes, and which architectural drivers shape the rest of the design.
 
 ## 3.1 System context
 
-Rust is an EVM protocol for community currencies with demurrage ("rust"). "Rust" is the coin concept, not the implementation language; the implementation is Solidity on an EVM chain. Each community is an independent deployment with its own token, membership registry, treasury, governance, and gas funding budget. A shared factory creates communities through a three-party QR ceremony and draws from a protocol-level genesis gas treasury to bootstrap each new community's funding pool. Members use an Android wallet. A public dashboard reads community data. An indexer/API serves indexed data, and a relayer sponsors gas for members.
+Demurrage is an EVM protocol for community currencies whose value decays over time — a charge the protocol calls "rust". "demurrage" is the protocol name and "rust" is the coin concept, not the Rust programming language; the implementation is Solidity on an EVM chain. Each community is an independent deployment with its own token, membership registry, treasury, governance, and gas funding budget. A shared factory creates communities through a three-party QR ceremony and draws from a protocol-level genesis gas treasury to bootstrap each new community's funding pool. Members use an Android wallet. A public dashboard reads community data. An indexer/API serves indexed data, and a relayer sponsors gas for members.
 
 ## 3.2 Actors
 
@@ -45,7 +45,7 @@ flowchart LR
     API[Read-only API]
     DB[(Postgres)]
     RPC[RPC endpoint]
-    Chain[EVM chain<br/>Rust contracts]
+    Chain[EVM chain<br/>Demurrage contracts]
 
     Member --> Wallet
     Outsider --> Wallet

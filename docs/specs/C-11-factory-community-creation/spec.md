@@ -7,7 +7,7 @@
 
 ## Context
 
-C-11 defines the three-party ceremony and the atomic creation of one Rust community. C-10 is accepted and owns the EIP-712 domain, the `RustPayload` envelope, canonical encoding, ECDSA validation, nonce scope, deadline, and replay denial. This spec applies those rules to the ceremony; it does not redefine them.
+C-11 defines the three-party ceremony and the atomic creation of one Demurrage community. C-10 is accepted and owns the EIP-712 domain, the `RustPayload` envelope, canonical encoding, ECDSA validation, nonce scope, deadline, and replay denial. This spec applies those rules to the ceremony; it does not redefine them.
 
 The ceremony signs one inner payload, `CommunityConfig`. The payload fixes the community's name, symbol, initial rust rate, exactly three initial members with aliases and approved values, the five governance parameters, the three funding parameters, and the initial relayer allowlist. The EIP-712 `hashStruct` of `CommunityConfig` is the ceremony config hash and the envelope's `payloadHash`. The nonce and deadline live only in the envelope.
 

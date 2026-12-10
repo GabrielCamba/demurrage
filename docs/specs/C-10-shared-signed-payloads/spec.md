@@ -7,7 +7,7 @@
 
 ## Context
 
-Every signed protocol action in Rust uses EIP-712 typed data: the three-party ceremony, the relayer intent, and any future typed payload. C-10 defines the parts those payloads have in common: the domain, the envelope, canonical encoding, signature validation, nonce, deadline, replay denial, and the boundary of the stateless `shared` module. It does not define the fields of any individual payload.
+Every signed protocol action in Demurrage uses EIP-712 typed data: the three-party ceremony, the relayer intent, and any future typed payload. C-10 defines the parts those payloads have in common: the domain, the envelope, canonical encoding, signature validation, nonce, deadline, replay denial, and the boundary of the stateless `shared` module. It does not define the fields of any individual payload.
 
 The signed message is an envelope that binds an inner payload's type hash and hash to a nonce and a deadline, and binds all four to one chain and one verifying contract through the EIP-712 domain. The signature is over `keccak256("\x19\x01" || domainSeparator || hashStruct(RustPayload))`. A payload signed for one chain, verifying contract, payload type, payload, nonce, deadline, or signer set is denied for any other combination.
 

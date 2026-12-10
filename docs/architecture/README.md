@@ -3,7 +3,7 @@
 - **Status:** accepted, descriptive
 - **Last updated:** 2026-12-04
 
-This directory describes the system architecture of Rust: its major parts, how they communicate, which data is authoritative, and where trust boundaries sit. It is a map, not a rulebook.
+This directory describes the system architecture of Demurrage: its major parts, how they communicate, which data is authoritative, and where trust boundaries sit. It is a map, not a rulebook.
 
 Binding sources:
 

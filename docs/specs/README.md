@@ -9,7 +9,7 @@ A constitution wins over a spec. Architecture pages and workspace `AGENTS.md` fi
 
 ## Authoring skill
 
-OpenCode includes a project-local helper at [`../.agents/skills/rust-spec/SKILL.md`](../.agents/skills/rust-spec/SKILL.md). It guides drafting and validation. It does not replace this convention.
+OpenCode includes a project-local helper at [`../.agents/skills/demurrage-spec/SKILL.md`](../.agents/skills/demurrage-spec/SKILL.md). It guides drafting and validation. It does not replace this convention.
 
 ## Working records
 

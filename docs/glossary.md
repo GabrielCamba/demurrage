@@ -13,10 +13,9 @@ Where a definition depends on an unresolved decision, it says so. Do not treat a
 
 | Term | Definition |
 |---|---|
-| **Rust** | The EVM protocol and community-currency concept described by this repository. It is not the Rust programming language. |
+| **Demurrage** | The EVM protocol described by this repository, and the time-based loss of token value it implements. It is not the Rust programming language. |
 | **rust** | The demurrage charge: value removed from a token balance over time and, in v1, moved to the community treasury. Use "demurrage" for the mechanism and "rust" for the charge. |
-| **Demurrage** | A time-based loss of token value intended to discourage accumulation. Rust implements demurrage as rust. |
-| **Community** | A group that operates one deployment of the Rust protocol: its token, membership, treasury, governance, and funding budget. |
+| **Community** | A group that operates one deployment of the Demurrage protocol: its token, membership, treasury, governance, and funding budget. |
 | **Community ID** | The identifier clients and services use to scope data and actions to one community. Contract addresses are authoritative; the exact representation is defined by the API and SDK specs. |
 | **`CommunityId`** | The SDK domain type that carries the Community ID. It is the 20-byte community address and carries no chain ID; the chain ID is a separate deployment-context input. See Community ID and Community address. |
 | **Community address** | The deterministic on-chain address of one community, equal to its token address. It is derived from the config hash and a fixed factory salt. The registry and clients use it as the community identifier; `name` and `symbol` are labels, not identifiers. The exact derivation is defined by C-11. |
@@ -69,7 +68,7 @@ Where a definition depends on an unresolved decision, it says so. Do not treat a
 | **Approved member value** | The token value governance has approved for an active member. The sum of active approved values defines the community's supply target. |
 | **Member value** | Shorthand for approved member value. Use the full term in normative text. |
 | **Value in force at execution** | The approved member value read at the start of a membership supply transition, before the membership state change. A removal burns it; a value change computes its signed delta against it. See C-05. |
-| **Circulating supply** | In Rust documentation, the community-approved supply target: the sum of all active members' approved values. It is not a market-float metric. The architecture calls it "target circulating supply" when contrasting it with on-chain total supply. |
+| **Circulating supply** | In Demurrage documentation, the community-approved supply target: the sum of all active members' approved values. It is not a market-float metric. The architecture calls it "target circulating supply" when contrasting it with on-chain total supply. |
 | **Total supply** | The actual ERC-20 supply on chain. Authorized mint, removal burn, and value-change burn keep it aligned with the approved supply target; after one or more capped burns, total supply is allowed to exceed the supply target by the total forgiven amount. C-05 owns the relationship between total supply and the supply target. |
 | **Initial mint** | The one-time mint during atomic community creation that credits each initial member exactly their configured approved value and sets total supply to the sum of those values. The treasury receives no initial balance. C-11 owns the initial mint. |
 | **Peg** | A target price for a community token. V1 has no on-chain peg, oracle, mint/redeem at a fixed price, or protocol-enforced parity; any reference to a local asset is a social convention outside the protocol. |
@@ -186,7 +185,7 @@ The terms relay intent, charge key, submission state, relayer operational addres
 | **Release salt** | A fixed 32-byte value derived deterministically and injectively from a chain ID, a release identity, and a contract key, used with CREATE2 to determine the address of a contract the release deployer deploys directly. It is distinct from the community `Salt`. |
 | **EIP-1167 clone** | A minimal proxy that delegates to an immutable implementation. The factory may use clones; implementations are not upgradeable. |
 | **Immutable deployment** | A deployment with no upgrade admin, no proxy upgrade path, and no built-in migration function. A new version is a separate deployment and requires a migration spec, an ADR, and explicit user approval. |
-| **Upgrade admin** | A privileged role that can replace contract code. It is denied in Rust. |
+| **Upgrade admin** | A privileged role that can replace contract code. It is denied in Demurrage. |
 | **Migration** | The controlled move of state or users to a new contract version. V1 has no built-in migration; a new version is a separate deployment, and moving state requires a future migration spec and ADR. |
 | **Registry** | The factory's append-only list of created communities. Entries are never deleted or modified. |
 | **Deployment artifact** | A generated record of deployed addresses and metadata, owned by `infra/` and consumed by the SDK, services, and dashboard. Chain state remains authoritative. |
@@ -206,7 +205,7 @@ The terms relay intent, charge key, submission state, relayer operational addres
 
 | Term | Definition |
 |---|---|
-| **EVM** | Ethereum Virtual Machine. Rust contracts target EVM-compatible chains. |
+| **EVM** | Ethereum Virtual Machine. Demurrage contracts target EVM-compatible chains. |
 | **EVM L2** | An EVM-compatible layer 2 network. The pilot targets an EVM L2; the final chain choice is open. |
 | **Chain** | The deployed EVM ledger that holds authoritative protocol state. |
 | **RPC endpoint** | The transport used to read chain state and submit transactions. It is untrusted; chain ID and response checks apply. |

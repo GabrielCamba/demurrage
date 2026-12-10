@@ -7,7 +7,7 @@
 
 ## Context
 
-`e2e/` owns the cross-stack scenarios that prove the Rust workspaces work together. A scenario drives the real contracts, indexer, Postgres read model, API, relayer, and dashboard against a local Anvil chain. The chain is authoritative; the indexer, API, and dashboard are caches. A scenario therefore asserts the on-chain effect first and the cache presentation second.
+`e2e/` owns the cross-stack scenarios that prove the Demurrage workspaces work together. A scenario drives the real contracts, indexer, Postgres read model, API, relayer, and dashboard against a local Anvil chain. The chain is authoritative; the indexer, API, and dashboard are caches. A scenario therefore asserts the on-chain effect first and the cache presentation second.
 
 This spec defines the scenario catalogue, the fixture and isolation rules, the signing harness, the time control, the smoke and full suites, and the failure-artifact contract. It verifies behavior owned elsewhere; it defines no protocol, contract, wallet, service, dashboard, local-stack, artifact, or CI gate rule. Every scenario cites the owner requirement IDs it validates.
 

@@ -25,4 +25,4 @@ This repository uses a split license by layer.
 
 ## Copyright holder
 
-The MIT text names `Rust contributors` as the copyright holder. Confirm or replace that name before publishing this repository.
+The MIT text names `Demurrage contributors` as the copyright holder. Confirm or replace that name before publishing this repository.

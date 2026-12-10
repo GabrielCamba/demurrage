@@ -7,7 +7,7 @@
 
 ## Context
 
-The wallet is the only signer in Rust. `wallet/core/` owns the device-side identity, the custody of its key material, the signing of protocol authorizations and self-paid transactions, the chain client, and the multi-community local state. It owns no protocol rule, no user flow, and no user-interface decision.
+The wallet is the only signer in Demurrage. `wallet/core/` owns the device-side identity, the custody of its key material, the signing of protocol authorizations and self-paid transactions, the chain client, and the multi-community local state. It owns no protocol rule, no user flow, and no user-interface decision.
 
 C-10 owns the signed-payload domain, envelope, canonical encoding, signature validity, nonce scope, deadline, and replay denial. C-13 owns the generated bindings, domain types, canonical forms, typed failures, and deployment registry. C-11 owns the ceremony payload `CommunityConfig`; C-20 owns the sponsored `RelayIntent`; C-08 and C-09 own proposal creation, voting, and execution; C-02 owns token transfer and approve. C-21 applies and consumes those rules and does not redefine any of them.
 

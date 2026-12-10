@@ -1,12 +1,10 @@
 # Demurrage
 
-## Rust
-
 Community currencies that lose value by design — and return it to the community.
 
-Rust is an **EVM protocol for local community currencies with demurrage** ("rust"). Each community mints its own token, holds its own treasury, keeps its own membership registry, governs itself, and funds its members' gas — all created together by a factory through a three-person QR ceremony.
+Demurrage is an **EVM protocol for local community currencies whose value decays over time** ("rust"). Each community mints its own token, holds its own treasury, keeps its own membership registry, governs itself, and funds its members' gas — all created together by a factory through a three-person QR ceremony.
 
-> **"Rust" is the coin concept, not the implementation language.**
+> **"demurrage" is the protocol name; "rust" is the coin concept, not the Rust programming language.**
 
 ## Status
 
