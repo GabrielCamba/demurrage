@@ -1,0 +1,102 @@
+# =============================================================================
+# Rust — repository ignore rules
+#
+# Only project artifacts are tracked. Anything that belongs to an AI assistant,
+# an editor, the operating system, or a build stays out of the repository.
+# =============================================================================
+
+# --- AI assistant and agent tooling ------------------------------------------
+# Local agent configuration, installed skills, and tool-specific instruction
+# files are not project content.
+.opencode/
+/.agents/
+.claude/
+.cursor/
+.windsurf/
+.cline/
+.continue/
+.aider*
+.amp/
+.codex/
+.gemini/
+.roo/
+.kiro/
+.mcp.json
+.claude.md
+CLAUDE.md
+GEMINI.md
+AGENTS.local.md
+skills-lock.json
+.github/copilot-instructions.md
+# Exception: the rust-spec authoring helper is part of the documentation
+# workflow (docs/specs/README.md links to it), so it is tracked.
+docs/.agents/*
+!docs/.agents/skills/
+docs/.agents/skills/*
+!docs/.agents/skills/rust-spec/
+.github/copilot-instructions.md
+
+# --- Secrets and environment -------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore/
+secrets/
+*.secret
+.CI_TOKEN
+
+# --- Node / TypeScript -------------------------------------------------------
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+dist/
+.turbo/
+.next/
+coverage/
+*.lcov
+
+# --- Solidity / Foundry ------------------------------------------------------
+out/
+cache/
+broadcast/
+
+# --- Kotlin / Gradle / Android -----------------------------------------------
+.gradle/
+build/
+local.properties
+.kotlin/
+captures/
+*.iml
+*.apk
+*.aab
+*.hprof
+
+# --- Tests and failure artifacts ---------------------------------------------
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# --- Logs and temporary files ------------------------------------------------
+*.log
+logs/
+tmp/
+*.tmp
+
+# --- Editors and operating system --------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~

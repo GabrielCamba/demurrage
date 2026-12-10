@@ -1,0 +1,12 @@
+# License
+
+This repository is not licensed as a single work. The license depends on the
+path:
+
+- `contracts/` and `services/` are licensed under the GNU Affero General Public
+  License v3.0 only (`AGPL-3.0-only`).
+- `packages/`, `wallet/`, `apps/dashboard/`, `infra/`, `e2e/`, and `docs/` are
+  licensed under the MIT License (`MIT`).
+
+See [`LICENSES/README.md`](LICENSES/README.md) for the exact per-path mapping
+and the full license texts in [`LICENSES/`](LICENSES/).
