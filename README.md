@@ -1,4 +1,6 @@
-# Rust
+# Demurrage
+
+## Rust
 
 Community currencies that lose value by design — and return it to the community.
 
