@@ -12,6 +12,18 @@ Demurrage is an **EVM protocol for local community currencies whose value decays
 
 The entire v1 system is specified normatively (36 spec files across 35 capabilities, all accepted), but no workspace is scaffolded. There are no contracts, SDK packages, services, wallet, dashboard, or tooling yet. This repository is the single source of truth for *what* the system must do; implementation follows the specs.
 
+## Pilot communities 
+
+We are looking for local communities interested in piloting a community currency with demurrage. This is a specification-first project; there is no live network yet.
+
+[Register interest](https://forms.gle/Nzk64314duFkroeL9)
+
+## Comunidades piloto
+
+Buscamos comunidades locales interesadas en pilotar una moneda comunitaria con demurrage. Este es un proyecto centrado primero en la especificación; todavía no existe una red activa.
+
+[Registrar interés](https://forms.gle/gbtDs9eibsSofLiT6)
+
 ## What it is
 
 - **A community coin with demurrage.** Every token loses value continuously (continuous compounding at an annual nominal rate, 10% by default). The accrual ("rust") goes to the community treasury, not to any individual.
